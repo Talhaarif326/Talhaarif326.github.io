@@ -1,0 +1,111 @@
+@media (max-width: 760px) {
+  .hero {
+    min-height: auto;
+    grid-template-columns: 1fr;
+    gap: 50px;
+    padding-block: 80px 95px;
+  }
+
+  .hero-art {
+    width: min(100%, 500px);
+    min-height: 470px;
+    margin-inline: auto;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .project-grid,
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-grid {
+    gap: 38px;
+  }
+}
+
+@media (max-width: 520px) {
+  .page-width,
+  .site-header {
+    width: min(100% - 34px, 1120px);
+  }
+
+  .site-header {
+    min-height: 70px;
+  }
+
+  .site-header nav {
+    gap: 15px;
+    font-size: 0.72rem;
+  }
+
+  .site-header nav a:first-child {
+    display: none;
+  }
+
+  .hero {
+    padding-top: 66px;
+  }
+
+  .hero-art {
+    min-height: 420px;
+  }
+
+  .chat-preview {
+    top: 75px;
+    right: 3px;
+    width: 76%;
+    min-height: 355px;
+    padding: 15px;
+  }
+
+  .weather-preview {
+    width: 55%;
+    min-height: 260px;
+    padding: 15px;
+  }
+
+  .weather-preview .phone-label {
+    margin-top: 55px;
+  }
+
+  .art-caption {
+    top: 5px;
+  }
+
+  .hero .eyebrow {
+    font-size: 0.58rem;
+    letter-spacing: 0.1em;
+  }
+
+  h1 {
+    font-size: clamp(3.25rem, 17vw, 5rem);
+  }
+
+  .section-heading {
+    display: block;
+  }
+
+  .section-aside {
+    margin-top: 14px;
+    text-align: left;
+  }
+
+  .project-card {
+    min-height: 330px;
+  }
+
+  .site-footer {
+    flex-wrap: wrap;
+    padding-block: 20px;
+  }
+
+  .site-footer p {
+    order: 1;
+    width: 100%;
+  }
+}
+

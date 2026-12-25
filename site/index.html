@@ -6,111 +6,154 @@
     <meta name="theme-color" content="#11120f">
     <meta
       name="description"
-      content="Talha Arif is a Flutter and full-stack developer building useful mobile apps and the APIs behind them."
+      content="Talha Arif is a Flutter and Node.js developer building cross-platform mobile apps and REST APIs with TypeScript, Express, and MongoDB."
     >
-    <meta property="og:title" content="Talha Arif — Flutter & Full-Stack Developer">
+    <meta property="og:title" content="Talha Arif — Flutter & Node.js Developer">
     <meta
       property="og:description"
-      content="Selected mobile, backend, and full-stack projects by Talha Arif."
+      content="Selected Flutter apps, Node.js APIs, and full-stack projects by Talha Arif."
     >
     <meta property="og:type" content="website">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles.css">
-    <title>Talha Arif — Flutter & Full-Stack Developer</title>
+    <title>Talha Arif — Flutter & Node.js Developer</title>
+    <script type="module" src="scripts/main.js"></script>
   </head>
   <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <a class="wordmark" href="#top" aria-label="Talha Arif, home">TA<span>.</span></a>
       <nav aria-label="Main navigation">
         <a href="#work">Selected work</a>
         <a href="#about">About</a>
+        <a class="cv-link" href="assets/Talha-Arif-CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
         <a class="nav-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
       </nav>
     </header>
 
-    <main id="top">
-      <section class="hero page-width" aria-labelledby="intro-title">
+    <main id="main">
+      <section id="top" class="hero page-width" aria-labelledby="intro-title">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="status-dot"></span> Flutter · APIs · Product-minded engineering</p>
-          <h1 id="intro-title">Useful software,<br>built with <em>care.</em></h1>
+          <p class="eyebrow"><span class="status-dot"></span> Flutter · Node.js · TypeScript · REST APIs</p>
+          <h1 id="intro-title">Flutter &amp; Node.js<br><em>developer.</em></h1>
           <p class="hero-description">
-            I’m Talha, a Flutter and full-stack developer. I build thoughtful mobile
-            experiences and the backend systems that make them work.
+            I’m Talha Arif, a Flutter and Node.js developer focused on cross-platform
+            mobile apps, REST APIs, and maintainable software architecture.
           </p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#work">Explore selected work <span aria-hidden="true">↓</span></a>
-            <a class="text-link" href="https://github.com/Talhaarif326" target="_blank" rel="noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
+            <a class="button button-primary" href="#work">View projects <span aria-hidden="true">↘</span></a>
+            <a class="text-link" href="assets/Talha-Arif-CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
           </div>
         </div>
-        <aside class="hero-note" aria-label="Development approach">
-          <div class="note-top"><span>THE APPROACH</span><span>01 — 03</span></div>
-          <div class="note-line"><span class="note-index">01</span><span>Make it useful</span><span class="note-mark">↗</span></div>
-          <div class="note-line"><span class="note-index">02</span><span>Keep it understandable</span><span class="note-mark">↗</span></div>
-          <div class="note-line"><span class="note-index">03</span><span>Improve it with every build</span><span class="note-mark">↗</span></div>
-          <p>Learning by shipping real projects, one considered detail at a time.</p>
+        <aside class="hero-art" aria-label="Examples of mobile applications">
+          <div class="art-caption">MOBILE APP DEVELOPMENT<br><strong>Featured work</strong></div>
+          <article class="phone-card chat-preview" aria-label="Whisper messaging app preview">
+            <div class="phone-status"><span>9:41</span><span>▰ ▰ ▰</span></div>
+            <div class="phone-brand">✳ whisper <span class="online-dot"></span></div>
+            <p class="phone-label">WHISPER / MESSAGING</p>
+            <h2>Real-time<br><em>messaging.</em></h2>
+            <div class="message-row"><span class="avatar">A</span><span><strong>Alex</strong><small>See you in a bit!</small></span><time>now</time></div>
+            <div class="message-row"><span class="avatar avatar-alt">S</span><span><strong>Sam</strong><small>That looks amazing.</small></span><time>2m</time></div>
+            <p class="phone-footer">FLUTTER · FIREBASE · BLOC</p>
+          </article>
+          <div class="phone-card weather-preview" aria-label="Weather app preview">
+            <div class="phone-status"><span>9:41</span><span>▰ ▰ ▰</span></div>
+            <p class="phone-label">WEATHER APPLICATION</p>
+            <strong>Weather<br><em>forecasts.</em></strong>
+            <span class="weather-mark" aria-hidden="true">☼</span>
+          </div>
+          <span class="art-sticker" aria-hidden="true">✳</span>
         </aside>
-        <div class="hero-index" aria-hidden="true"><span>PORTFOLIO</span><span>2026</span></div>
       </section>
 
       <section id="work" class="work-section page-width" aria-labelledby="work-title">
-        <div class="section-heading">
+        <div class="section-heading" data-reveal>
           <div>
-            <p class="eyebrow">A FEW THINGS I’VE MADE</p>
-            <h2 id="work-title">Selected work<span class="accent">.</span></h2>
+            <p class="eyebrow">01 / SELECTED WORK</p>
+            <h2 id="work-title">Selected projects<span class="accent">.</span></h2>
           </div>
-          <p class="section-aside">Mobile apps, full-stack products<br>and backend experiments.</p>
+          <p class="section-aside">Mobile applications, APIs,<br>and full-stack products.</p>
         </div>
 
         <div class="project-grid">
-          <article class="project-card project-weather">
+          <article class="project-card project-weather" data-reveal>
             <div class="project-top">
               <span class="project-number">01 / MOBILE</span>
               <span class="project-symbol" aria-hidden="true">°</span>
             </div>
             <h3>Weather<br>Application</h3>
-            <p class="project-description">Current conditions and forecasts with saved places, local caching, and an optional weather-aware AI assistant.</p>
+            <p class="project-description">Location-aware forecasts, saved cities, hourly and 7-day outlooks, smart alerts, and offline SQLite caching, with a Gemini assistant grounded in live weather data.</p>
             <ul class="tags" aria-label="Technologies">
-              <li>Flutter</li><li>Riverpod</li><li>SQLite</li>
+              <li>Flutter</li><li>Riverpod</li><li>SQLite</li><li>Gemini</li>
             </ul>
+            <details class="project-details">
+              <summary>Technical details <span aria-hidden="true">+</span></summary>
+              <p>Forecasts are cached by location in SQLite, and the Gemini assistant uses current forecast context to answer weather questions.</p>
+            </details>
             <a class="project-link" href="https://github.com/Talhaarif326/Weather-Application" target="_blank" rel="noreferrer">Explore project <span aria-hidden="true">↗</span></a>
           </article>
 
-          <article class="project-card project-zeptra">
+          <article class="project-card project-zeptra" data-reveal>
             <div class="project-top">
               <span class="project-number">02 / FULL STACK</span>
               <span class="project-symbol" aria-hidden="true">Z</span>
             </div>
             <h3>Zeptra</h3>
-            <p class="project-description">A tour discovery and planning app connecting a Flutter client to an API for accounts, tours, reviews, and location-based search.</p>
+            <p class="project-description">A full-stack tour platform with JWT authentication, OTP password recovery, nested reviews, and MongoDB-powered discovery and location search.</p>
             <ul class="tags" aria-label="Technologies">
-              <li>Flutter</li><li>Express</li><li>MongoDB</li>
+              <li>Flutter</li><li>BLoC</li><li>Node.js</li><li>MongoDB</li>
             </ul>
+            <details class="project-details">
+              <summary>Technical details <span aria-hidden="true">+</span></summary>
+              <p>A full-stack monorepo that combines a Flutter client with an Express API, JWT-protected accounts, OTP recovery, and MongoDB aggregations.</p>
+            </details>
             <a class="project-link" href="https://github.com/Talhaarif326/Zeptra" target="_blank" rel="noreferrer">Explore project <span aria-hidden="true">↗</span></a>
           </article>
 
-          <article class="project-card project-whisper">
+          <article class="project-card project-whisper" data-reveal>
             <div class="project-top">
               <span class="project-number">03 / MOBILE</span>
               <span class="project-symbol" aria-hidden="true">w.</span>
             </div>
             <h3>Whisper</h3>
-            <p class="project-description">A Flutter messaging app with Firebase sign-in, contact browsing, real-time one-to-one chats, and theme settings.</p>
+            <p class="project-description">A Clean Architecture chat app with Firebase authentication, live messaging, and Android push notifications using Firebase Cloud Messaging and a tested Node.js function.</p>
             <ul class="tags" aria-label="Technologies">
-              <li>Flutter</li><li>BLoC</li><li>Firebase</li>
+              <li>Flutter</li><li>BLoC</li><li>Firestore</li><li>FCM</li>
             </ul>
+            <details class="project-details">
+              <summary>Technical details <span aria-hidden="true">+</span></summary>
+              <p>Data, domain, and presentation layers keep Firebase operations behind repository contracts and use cases.</p>
+            </details>
             <a class="project-link" href="https://github.com/Talhaarif326/whisper" target="_blank" rel="noreferrer">Explore project <span aria-hidden="true">↗</span></a>
           </article>
 
-          <article class="project-card project-shortener">
+          <article class="project-card project-favorite" data-reveal>
             <div class="project-top">
-              <span class="project-number">04 / BACKEND</span>
+              <span class="project-number">04 / MOBILE</span>
+              <span class="project-symbol" aria-hidden="true">⌖</span>
+            </div>
+            <h3>Favorite Places</h3>
+            <p class="project-description">A location and photo journal for saving meaningful places locally, with map interactions and persistent SQLite storage.</p>
+            <ul class="tags" aria-label="Technologies">
+              <li>Flutter</li><li>Riverpod</li><li>LocationIQ</li>
+            </ul>
+            <a class="project-link" href="https://github.com/Talhaarif326/favorite_places_application" target="_blank" rel="noreferrer">Explore project <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="project-card project-shortener" data-reveal>
+            <div class="project-top">
+              <span class="project-number">05 / BACKEND</span>
               <span class="project-symbol" aria-hidden="true">↗</span>
             </div>
             <h3>URL Shortener<br>API</h3>
-            <p class="project-description">A typed REST API for authenticated link creation and redirects, backed by MongoDB with request validation.</p>
+            <p class="project-description">An authenticated link-shortening API with custom aliases, per-user link listings, and redirects, tested with Vitest and packaged with Docker.</p>
             <ul class="tags" aria-label="Technologies">
-              <li>TypeScript</li><li>Express</li><li>JWT</li>
+              <li>TypeScript</li><li>Express</li><li>Zod</li><li>Docker</li>
             </ul>
+            <details class="project-details">
+              <summary>Technical details <span aria-hidden="true">+</span></summary>
+              <p>Request validation, JWT authentication, and Vitest coverage are automated through GitHub Actions; the API is containerized for deployment.</p>
+            </details>
             <a class="project-link" href="https://github.com/Talhaarif326/url-shortner-typscript" target="_blank" rel="noreferrer">Explore project <span aria-hidden="true">↗</span></a>
           </article>
         </div>
@@ -118,35 +161,44 @@
 
       <section id="about" class="about-section">
         <div class="page-width about-grid">
-          <div>
-            <p class="eyebrow">A LITTLE ABOUT ME</p>
-            <h2>From the first screen<br>to the <em>whole system.</em></h2>
+          <div data-reveal>
+            <p class="eyebrow">02 / ABOUT</p>
+            <h2>Flutter &amp; Node.js<br><em>Developer</em></h2>
           </div>
-          <div class="about-copy">
-            <p>I enjoy turning an idea into something people can use: shaping the interface, connecting APIs, and keeping the underlying code clear enough to grow.</p>
-            <p>Most of my work is in Flutter and Dart, with backend projects in Node.js, Express, TypeScript, and databases including Firebase, MongoDB, and PostgreSQL.</p>
-            <div class="skill-line"><span>Mobile</span><span>Flutter · Dart · BLoC · Riverpod</span></div>
-            <div class="skill-line"><span>Backend</span><span>Node.js · Express · REST · TypeScript</span></div>
-            <div class="skill-line"><span>Data</span><span>Firebase · MongoDB · PostgreSQL</span></div>
+          <div class="about-copy" data-reveal>
+            <p>I build cross-platform applications and backend services, with a focus on maintainable architecture, testing, and reliable implementation.</p>
+            <p>I’m a Computer Science graduate from the University of Malakand. Since September 2025, my independent work has spanned Flutter apps, Node.js APIs, authentication, real-time messaging, cloud deployment, and automated testing.</p>
+            <div class="skill-line"><span>Mobile</span><span>Flutter · Dart · Dio · Retrofit · BLoC · Riverpod</span></div>
+            <div class="skill-line"><span>Architecture</span><span>Clean Architecture · Repositories · Use cases · DI</span></div>
+            <div class="skill-line"><span>Backend</span><span>Node.js · Express · TypeScript · MongoDB · JWT · Zod</span></div>
+            <div class="skill-line"><span>Delivery</span><span>GitHub Actions · Docker · Render · Vitest · Flutter Test</span></div>
+            <div class="skill-line"><span>Education</span><span>BS Computer Science · University of Malakand · 2022–2026</span></div>
+            <div class="skill-line"><span>Also studied</span><span>Diploma in Information Technology · GTVC Dargai · 2023–2024</span></div>
+            <div class="skill-line"><span>Languages</span><span>Pashto · Urdu · English</span></div>
+            <a class="text-link about-cv" href="assets/Talha-Arif-CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
           </div>
         </div>
       </section>
 
-      <section id="contact" class="contact-section page-width">
-        <p class="eyebrow">HAVE A GOOD IDEA?</p>
-        <h2>Let’s make it<br><em>real.</em></h2>
-        <p class="contact-copy">I’m always glad to connect with people building useful things.</p>
+      <section id="contact" class="contact-section page-width" data-reveal>
+        <p class="eyebrow">CONTACT</p>
+        <h2>Get in <em>touch.</em></h2>
+        <p class="contact-copy">Available for remote internships and junior developer roles. Based in Islamabad, Pakistan.</p>
         <div class="contact-links">
+          <a href="mailto:talhaarif554@gmail.com">Email <span aria-hidden="true">↗</span></a>
+          <button class="copy-email" type="button" data-copy-email>Copy email <span aria-hidden="true">↗</span></button>
           <a href="https://github.com/Talhaarif326" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
           <a href="https://www.linkedin.com/in/talha-arif-247b67291" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
           <a href="https://x.com/TalhaArif794" target="_blank" rel="noreferrer">X <span aria-hidden="true">↗</span></a>
         </div>
+        <p class="copy-feedback" data-copy-feedback role="status" aria-live="polite"></p>
       </section>
     </main>
 
     <footer class="site-footer page-width">
       <a class="wordmark" href="#top">TA<span>.</span></a>
-      <p>Designed and built by Talha Arif</p>
+      <p>© 2026 Talha Arif</p>
+      <button class="motion-toggle" type="button" data-motion-toggle aria-pressed="false">Motion: on</button>
       <a href="#top">Back to top ↑</a>
     </footer>
   </body>

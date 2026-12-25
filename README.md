@@ -1,6 +1,15 @@
 # Talha Arif — Portfolio
 
-The source for [talhaarif326.github.io](https://talhaarif326.github.io), a small static portfolio built with HTML and CSS in `site/`.
+The source for [talhaarif326.github.io](https://talhaarif326.github.io), a static portfolio built with HTML, CSS, and native JavaScript modules in `site/`.
+
+## Structure
+
+- `site/index.html` contains the page content and semantic structure.
+- `site/styles.css` loads base, layout, component, responsive, and motion styles from `site/styles/`.
+- `site/scripts/main.js` initializes focused modules for contact actions, scroll reveals, motion controls, and section-aware navigation.
+- `site/assets/Talha-Arif-CV.pdf` is the downloadable résumé.
+
+Animations respect the system reduced-motion preference and can be paused with the footer control.
 
 ## Local preview
 
